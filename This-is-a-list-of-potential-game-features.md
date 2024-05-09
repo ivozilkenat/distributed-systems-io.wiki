@@ -1,0 +1,9 @@
+1. **Basic Movement and Shooting Mechanics**: Implement simple movement controls (e.g., WASD keys) and shooting mechanics (e.g., mouse click to shoot) to allow players to navigate the game world and engage in combat easily. Complexity: Low.
+2. **Inventory System**: Create a basic inventory system for players to manage their collected items or weapons. Keep it simple with limited slots and straightforward item management mechanics. Complexity: Low.
+3. **Scavenging**: Introduce basic loot mechanics where players can scavenge for weapons and items scattered around the game world. Randomize loot spawns to add variety. Complexity: Low.
+4. **Map and Safe Zone**: Design a simple map with a shrinking safe zone that gradually forces players into closer proximity, encouraging encounters. Keep the map small and easy to navigate. Complexity: Low to Medium.
+5. **Health and Healing Items**: Include basic health mechanics with simple healing items like medkits or bandages that players can use to restore their health. Complexity: Low.
+6. **Spectator Mode**: Implement a basic spectator mode that allows players to watch ongoing battles after they've been eliminated. Keep it simple with a free-roaming camera. Complexity: Low to Medium.
+7. **Player Count and Leaderboard**: Display the current player count and a basic leaderboard showing the remaining players in the game. Keep it minimalistic with just player names and ranks. Complexity: Low.
+8. **Basic Sound Effects**: Include simple sound effects for actions like shooting, picking up items, and taking damage to enhance immersion. Complexity: Low.
+9. **End Game Summary**: Display a basic end game summary screen showing the final rankings of players after a match ends. Keep it simple with minimal animations or effects. Complexity: Low.
